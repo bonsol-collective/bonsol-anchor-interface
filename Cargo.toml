@@ -14,7 +14,7 @@ idl-build = ["anchor-lang/idl-build"]
 [dependencies]
 anchor-lang = { version = "0.31.1" }  # Update to 0.31.1
 bonsol-schema = { path = "../personal-clones/bonsol/schemas" }
-bonsol-interface = { path = "../personal-clones/bonsol/onchain/interface", features = ["on-chain"], default-features = false }
+bonsol-interface = { path = "../rohanbranch/bonsol/onchain/interface", features = ["on-chain"], default-features = false }
 paste = "1.0.12"
 
 

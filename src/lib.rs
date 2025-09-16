@@ -1,27 +1,13 @@
 use anchor_lang::declare_id;
 use anchor_lang::prelude::Pubkey;
-use bonsol_schema::{
-    root_as_deploy_v1, root_as_execution_request_v1, DeployV1, ExecutionRequestV1,
-};
-use paste::paste;
-use std::marker::PhantomData;
-use std::ops::Deref;
 
 pub use bonsol_interface::*;
-pub use bonsol_schema;
 
-pub mod instructions {
-    pub use bonsol_interface::instructions::{execute_v1, execute_v1_with_accounts, ExecutionConfig, CallbackConfig, InputRef};
-}
-
-pub mod callback {
-    pub use bonsol_interface::callback::handle_callback;
+pub mod bonsol_interface {
+    pub use bonsol_interface::*;
 }
 
 declare_id!("BoNsHRcyLLNdtnoDf8hiCNZpyehMC4FDMxs6NTxFi3ew");
-
-static OWNERS: [Pubkey; 1] = [crate::ID];
-
 macro_rules! impl_anchor_for {
     (
         $type:ident,
@@ -78,9 +64,6 @@ macro_rules! impl_anchor_for {
         }
     };
 }
-// Usage example:
-impl_anchor_for!(DeployV1, root_as_deploy_v1);
-impl_anchor_for!(ExecutionRequestV1, root_as_execution_request_v1);
 
 pub struct Bonsol {}
 
@@ -99,9 +82,3 @@ macro_rules! impl_anchor_for_idl {
         }
     };
 }
-
-#[cfg(feature = "idl-build")]
-impl_anchor_for_idl!(DeployV1);
-
-#[cfg(feature = "idl-build")]
-impl_anchor_for_idl!(ExecutionRequestV1);
