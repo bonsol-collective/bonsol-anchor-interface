@@ -2,8 +2,8 @@
 name = "bonsol-anchor-interface"
 version = "0.6.0"
 description = "Anchor Interface definitions for Bonsol"
-authors = ["anagram build team"]
-repository = "https://github.com/anagrambuild/bonsol-anchor-interface"
+authors = ["Bonsol team"]
+repository = "https://github.com/bonsol-collective/bonsol-anchor-interface"
 license = "MIT"
 edition = "2021"
 
