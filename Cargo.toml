@@ -1,9 +1,9 @@
 [package]
 name = "bonsol-anchor-interface"
-version = "0.4.6"
+version = "0.6.0"
 description = "Anchor Interface definitions for Bonsol"
 authors = ["anagram build team"]
-repository = "https://github.com/anagrambuild/bonsol-anchor-interface-2"
+repository = "https://github.com/anagrambuild/bonsol-anchor-interface"
 license = "MIT"
 edition = "2021"
 
@@ -13,8 +13,8 @@ idl-build = ["anchor-lang/idl-build"]
 
 [dependencies]
 anchor-lang = { version = "0.31.1" }
-bonsol-schema = { path = "../bonsol/schemas" }
-bonsol-interface = { path = "../bonsol/onchain/interface", features = ["on-chain"], default-features = false }
+bonsol-schema = { version = "0.6.0" }
+bonsol-interface = { version = "0.6.0", features = ["on-chain"], default-features = false }
 paste = "1.0.12"
 
 
