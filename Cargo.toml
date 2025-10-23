@@ -1,6 +1,6 @@
 [package]
 name = "bonsol-anchor-interface"
-version = "0.6.0"
+version = "0.6.1"
 description = "Anchor Interface definitions for Bonsol"
 authors = ["Bonsol team"]
 repository = "https://github.com/bonsol-collective/bonsol-anchor-interface"
@@ -13,8 +13,8 @@ idl-build = ["anchor-lang/idl-build"]
 
 [dependencies]
 anchor-lang = { version = "0.31.1" }
-bonsol-schema = { version = "0.6.0" }
-bonsol-interface = { version = "0.6.0", features = ["on-chain"], default-features = false }
+bonsol-schema = { version = "0.6.1" }
+bonsol-interface = { version = "0.6.1", features = ["on-chain"], default-features = false }
 paste = "1.0.12"
 
 
